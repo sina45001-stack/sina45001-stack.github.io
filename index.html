@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Willow &amp; Stone — Boutique Massage Spa in Mayfair, London</title>
+  <meta name="description" content="A quiet, restorative massage spa in the heart of the United Kingdom. Deep tissue, bespoke aromatherapy, hot basalt stone, and couples massage rituals in Mayfair, London." />
+  <meta property="og:title" content="Willow & Stone — Boutique Massage Spa, London" />
+  <meta property="og:description" content="Unhurried therapeutic massage, warm basalt stones, and British botanical aromatherapy in a Georgian townhouse sanctuary." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-spa.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%232b3a30'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23f7f4ee'%3EW%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Willow & Stone Home">
+        <span class="brand-mark" data-bind="brandName">Willow &amp; Stone</span>
+        <span class="brand-sub" data-bind="brandCity">London</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#philosophy">Sanctuary</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#rituals">Rituals</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="header-book-btn" data-open-booking>
+          Book a Massage
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#philosophy" class="mobile-link">Sanctuary</a>
+        <a href="#treatments" class="mobile-link">Treatments</a>
+        <a href="#rituals" class="mobile-link">Rituals</a>
+        <a href="#visit" class="mobile-link">Visit &amp; Hours</a>
+        <button type="button" class="btn btn-primary btn-full mobile-link" data-open-booking>Book a Massage</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero-media">
+        <img src="assets/hero-spa.jpg" alt="Sunlit Georgian townhouse massage treatment room with linen-draped table and fresh eucalyptus" class="hero-image" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">Mayfair, London &middot; United Kingdom</p>
+          <h1>Restorative massage, unhurried and deeply quiet.</h1>
+          <p class="hero-lead">
+            A dedicated massage sanctuary inside a restored Georgian townhouse. Tailored bodywork, warm basalt stones, and small-batch British botanical oils.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-light" id="hero-book-btn" data-open-booking>Reserve a treatment</button>
+            <a href="#treatments" class="link-light">Explore menu <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bar">
+        <div class="container hero-bar-inner">
+          <span data-bind="shortAddress">14 Mount Street, Mayfair, London W1K 2TH</span>
+          <span class="bar-divider" aria-hidden="true"></span>
+          <span data-bind="hoursSummary">Open daily &middot; 09:00 – 21:00</span>
+          <span class="bar-divider" aria-hidden="true"></span>
+          <a href="tel:+442079460821" data-bind-href="phoneHref" data-bind="phoneDisplay">+44 (0)20 7946 0821</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Sanctuary -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container philosophy-grid">
+        <div class="philosophy-media reveal">
+          <div class="image-frame">
+            <img src="assets/tea-lounge.jpg" alt="Quiet relaxation lounge with boucle armchair, travertine table and herbal tea service" />
+          </div>
+          <p class="image-caption">The quiet lounge &mdash; complimentary herbal infusion served before and after every session.</p>
+        </div>
+
+        <div class="philosophy-copy reveal">
+          <p class="eyebrow">The Sanctuary</p>
+          <h2>Designed around touch, stillness, and time.</h2>
+          <p class="lead-text">
+            We focus exclusively on therapeutic and restorative massage. No crowded thermal queues, no rushed turnover &mdash; just quiet limewashed rooms, heated organic linen tables, and therapists who listen closely before placing a hand on your shoulders.
+          </p>
+          <p>
+            Every booking includes an unhurried consultation to calibrate pressure, focus areas, and botanical oil blend, followed by time in our tea lounge with wild chamomile and nettle infusion before stepping back out into the city.
+          </p>
+
+          <dl class="facts-row">
+            <div>
+              <dt>Accredited Team</dt>
+              <dd>FHT &amp; CThA certified massage therapists with 6+ years clinical practice.</dd>
+            </div>
+            <div>
+              <dt>British Botanicals</dt>
+              <dd>Cold-pressed oils infused with English lavender, rosemary, and sweet birch.</dd>
+            </div>
+            <div>
+              <dt>Unhurried Rooms</dt>
+              <dd>15-minute buffer between guests so every session begins and ends in calm.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatment Menu -->
+    <section class="section section-tinted" id="treatments">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow">Treatment Menu</p>
+            <h2>Massages tailored to the day you&rsquo;re having.</h2>
+          </div>
+          <p class="section-note">
+            All prices are in GBP (&pound;) and include your consultation, heated table, botanical oil blend, and post-treatment herbal tea.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter treatments by category">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" id="tab-all">All Treatments</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="signature" id="tab-signature">Signature</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="therapeutic" id="tab-therapeutic">Deep &amp; Therapeutic</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="couples" id="tab-couples">Couples</button>
+        </div>
+
+        <div class="menu-list" id="menu-list" aria-live="polite">
+          <!-- Rendered cleanly via script.js -->
+        </div>
+
+        <div class="menu-footer reveal">
+          <p>Looking to gift a quiet afternoon? Physical linen-wrapped gift cards and instant UK digital vouchers are available for any treatment.</p>
+          <button type="button" class="link-dark" data-open-enquiry>Enquire about gift vouchers <span aria-hidden="true">&rarr;</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Rituals -->
+    <section class="section" id="rituals">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Signature Rituals</p>
+          <h2>Slow warmth, bespoke oils, shared stillness.</h2>
+        </div>
+
+        <div class="rituals-grid">
+          <article class="ritual-card reveal">
+            <div class="ritual-media">
+              <img src="assets/hot-stone.jpg" alt="Smooth dark basalt hot massage stones beside rolled linen towels and rosemary oil" />
+            </div>
+            <div class="ritual-body">
+              <div class="ritual-meta">
+                <span>75 / 105 min</span>
+                <span>From &pound;120</span>
+              </div>
+              <h3>Warm Basalt Stone</h3>
+              <p>Hand-smoothed volcanic stones radiate deep, even heat into tight shoulders and lower back while long rhythmic strokes ease built-up tension.</p>
+              <button type="button" class="text-action" data-book-treatment="hot-stone">Book Warm Basalt <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </article>
+
+          <article class="ritual-card reveal">
+            <div class="ritual-media">
+              <img src="assets/aromatherapy.jpg" alt="Amber glass aromatherapy oil bottles with lavender and eucalyptus on a travertine tray" />
+            </div>
+            <div class="ritual-body">
+              <div class="ritual-meta">
+                <span>60 / 90 min</span>
+                <span>From &pound;100</span>
+              </div>
+              <h3>Bespoke Aromatherapy</h3>
+              <p>Choose your sensory mood &mdash; Rest, Clarity, or Ground &mdash; before a flowing lymphatic massage with warm Cotswold lavender and eucalyptus oil.</p>
+              <button type="button" class="text-action" data-book-treatment="aromatherapy">Book Aromatherapy <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </article>
+
+          <article class="ritual-card reveal">
+            <div class="ritual-media">
+              <img src="assets/couples-suite.jpg" alt="Two parallel massage beds in a private couples suite with stoneware tea service" />
+            </div>
+            <div class="ritual-body">
+              <div class="ritual-meta">
+                <span>90 / 120 min</span>
+                <span>From &pound;240</span>
+              </div>
+              <h3>Couples Sanctuary Suite</h3>
+              <p>Our private double room features side-by-side heated tables, individually tailored pressures, warm towel foot cleansing, and herbal tea for two.</p>
+              <button type="button" class="text-action" data-book-treatment="couples-sanctuary">Book Couples Suite <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Experience (Dark Sage Band) -->
+    <section class="section section-sage" aria-label="How your visit unfolds">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow eyebrow-light">The Ritual</p>
+            <h2>Every appointment follows three unhurried chapters.</h2>
+          </div>
+          <p class="section-note section-note-light">
+            Arrive ten minutes early to change into warm cotton robes and leave the city outside.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-item reveal">
+            <span class="step-num">01</span>
+            <h3>Arrival &amp; Consultation</h3>
+            <p>Settle in with warm herbal infusion as your therapist reviews tension areas, preferred pressure, and any injuries before selecting your oil blend.</p>
+          </li>
+          <li class="step-item reveal">
+            <span class="step-num">02</span>
+            <h3>Tailored Bodywork</h3>
+            <p>Your treatment takes place on a wide heated linen table under soft daylight or candlelight, combining clinical precision with slow restorative rhythm.</p>
+          </li>
+          <li class="step-item reveal">
+            <span class="step-num">03</span>
+            <h3>Quiet Recovery</h3>
+            <p>Take your time returning to the day in our calm lounge with chamomile tea, warm citrus towel, and personalised aftercare notes from your therapist.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Guest Notes -->
+    <section class="section section-tinted" aria-label="Guest reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Guest Notes</p>
+          <h2>Kind words from returning visitors.</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;The calmest hour I&rsquo;ve spent in London all year. My therapist found every knot in my upper back without ever feeling rushed.&rdquo;</blockquote>
+            <figcaption>&mdash; Hannah Whitaker, <span>Marylebone</span></figcaption>
+          </figure>
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;Booked the Couples Sanctuary for our anniversary. The room smelled faintly of rosemary and warm linen, and the tea afterwards was lovely.&rdquo;</blockquote>
+            <figcaption>&mdash; James &amp; Priya Patel, <span>Richmond</span></figcaption>
+          </figure>
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;Proper deep tissue work in a space that actually feels peaceful rather than clinical. I leave a monthly slot on my calendar now.&rdquo;</blockquote>
+            <figcaption>&mdash; Oliver Brooks, <span>Canary Wharf</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact -->
+    <section class="section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Find us in the heart of Mayfair.</h2>
+          <p class="lead-text">
+            A five-minute walk from Bond Street and Green Park stations. Please ring the brass bell beside the courtyard door on arrival.
+          </p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>Address</dt>
+              <dd data-bind="fullAddress">14 Mount Street, Mayfair<br />London W1K 2TH, United Kingdom</dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+442079460821" data-bind-href="phoneHref" data-bind="phoneDisplay">+44 (0)20 7946 0821</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@willowandstone.co.uk" data-bind-href="emailHref" data-bind="emailDisplay">hello@willowandstone.co.uk</a></dd>
+            </div>
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>
+                Monday &ndash; Friday: 09:00 &ndash; 21:00<br />
+                Saturday &ndash; Sunday: 10:00 &ndash; 20:00
+              </dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <button type="button" class="btn btn-primary" data-open-booking>Book Online</button>
+            <a class="btn btn-outline" href="https://wa.me/442079460821" target="_blank" rel="noopener noreferrer" data-bind-href="whatsappHref">WhatsApp Concierge</a>
+          </div>
+        </div>
+
+        <div class="enquiry-panel reveal">
+          <h3>Send a quick enquiry</h3>
+          <p>Questions about pregnancy massage, private group bookings, or gift vouchers? Leave a note and our reception team will reply within two hours.</p>
+
+          <form id="enquiry-form" novalidate>
+            <div class="form-row">
+              <label for="enq-name">Your name</label>
+              <input type="text" id="enq-name" name="name" placeholder="e.g. Sophie Davies" required />
+            </div>
+            <div class="form-row-grid">
+              <div class="form-row">
+                <label for="enq-email">Email address</label>
+                <input type="email" id="enq-email" name="email" placeholder="you@example.co.uk" required />
+              </div>
+              <div class="form-row">
+                <label for="enq-topic">Topic</label>
+                <select id="enq-topic" name="topic">
+                  <option value="Booking question">Booking question</option>
+                  <option value="Gift voucher">Gift voucher</option>
+                  <option value="Couples or group visit">Couples or group visit</option>
+                  <option value="Pregnancy / medical note">Pregnancy / medical note</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="enq-message">Message</label>
+              <textarea id="enq-message" name="message" rows="4" placeholder="Tell us your preferred date, treatment, or question..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+            <p class="form-feedback" id="enquiry-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" data-bind="brandName">Willow &amp; Stone</span>
+        <p data-bind="footerTagline">Boutique massage &amp; bodywork sanctuary &middot; United Kingdom.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#philosophy">Sanctuary</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#rituals">Rituals</a>
+        <a href="#visit">Visit</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> <span data-bind="brandName">Willow &amp; Stone</span>. All rights reserved.</p>
+        <p class="demo-note">Mayfair, London &middot; By appointment &amp; walk-in enquiries welcome.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Online Reservation</p>
+          <h2 id="booking-modal-title">Reserve your massage</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <div id="booking-form-wrap">
+        <form id="booking-form" novalidate>
+          <div class="form-row">
+            <label for="book-treatment">Treatment</label>
+            <select id="book-treatment" name="treatment" required></select>
+          </div>
+
+          <div class="form-row-grid">
+            <div class="form-row">
+              <label for="book-duration">Duration</label>
+              <select id="book-duration" name="duration" required></select>
+            </div>
+            <div class="form-row">
+              <label for="book-pressure">Preferred pressure</label>
+              <select id="book-pressure" name="pressure">
+                <option value="Gentle">Gentle &amp; soothing</option>
+                <option value="Medium" selected>Medium &amp; balanced</option>
+                <option value="Firm">Firm</option>
+                <option value="Deep Tissue">Deep tissue</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-grid">
+            <div class="form-row">
+              <label for="book-date">Preferred date</label>
+              <input type="date" id="book-date" name="date" required />
+            </div>
+            <div class="form-row">
+              <label for="book-time">Time</label>
+              <select id="book-time" name="time" required>
+                <option value="09:30">09:30</option>
+                <option value="11:00">11:00</option>
+                <option value="12:30">12:30</option>
+                <option value="14:00" selected>14:00</option>
+                <option value="15:30">15:30</option>
+                <option value="17:00">17:00</option>
+                <option value="18:30">18:30</option>
+                <option value="19:30">19:30</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-grid">
+            <div class="form-row">
+              <label for="book-name">Full name</label>
+              <input type="text" id="book-name" name="name" placeholder="Full name" required />
+            </div>
+            <div class="form-row">
+              <label for="book-phone">UK mobile / phone</label>
+              <input type="tel" id="book-phone" name="phone" placeholder="+44 7700 900123" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="book-email">Email address</label>
+            <input type="email" id="book-email" name="email" placeholder="you@example.co.uk" required />
+          </div>
+
+          <div class="booking-summary">
+            <div>
+              <span class="summary-label">Estimated total</span>
+              <span class="summary-detail" id="summary-treatment-label">&mdash;</span>
+            </div>
+            <strong class="summary-price" id="summary-price">&pound;95</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+          <p class="modal-disclaimer">No payment is taken online. You&rsquo;ll receive confirmation from our reception team.</p>
+          <p class="form-feedback" id="booking-error" role="alert"></p>
+        </form>
+      </div>
+
+      <div id="booking-confirmation" class="confirmation-view" hidden>
+        <p class="eyebrow">Request Received</p>
+        <h3>We look forward to welcoming you.</h3>
+        <p id="confirmation-text"></p>
+        <div class="confirmation-code">
+          <span>Reference</span>
+          <strong id="confirmation-ref">WS-0000</strong>
+        </div>
+        <p class="modal-disclaimer">Note: This is a demo booking confirmation. Connect your live calendar (Fresha, Treatwell, Calendly, or WhatsApp) when publishing your final details.</p>
+        <button type="button" class="btn btn-primary btn-full" id="confirmation-done">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
