@@ -1,23 +1,16 @@
-# Willow & Stone — Multi-Location UK Massage Sanctuaries
+# Willow & Stone — All UK Massage Spas & Service-to-Location Booking
 
-Ultra-luxury responsive static website for **4 distinctive UK massage spa locations**, hosted on **GitHub Pages** (`https://sina45001-stack.github.io/`).
+Responsive luxury static website showcasing **all 4 UK massage spas on one page**, ready for **GitHub Pages** (`https://sina45001-stack.github.io/`).
 
-## Distinctive UK Houses (each with its own visual theme, photo, menu & branch code)
-| House | Code | Visual Mood | Direct Share Link |
-| --- | --- | --- | --- |
-| **Mayfair** (London W1K) | `MAY` | Warm Georgian Linen & Woodland Sage | `?location=mayfair` |
-| **Knightsbridge** (London SW1X) | `KNI` | Nocturnal Espresso & Champagne Gold | `?location=knightsbridge` |
-| **Manchester** (Spinningfields M3) | `MAN` | Warm Travertine & Terracotta Bronze | `?location=manchester` |
-| **Edinburgh** (New Town EH2) | `EDI` | Highland Slate & Forest Pine | `?location=edinburgh` |
+## How the Booking Flow Works
+1. **All 4 UK spas are always visible** side by side (`#houses`) with distinct photography, mood, full street address, postcode, hours, phone, **Book**, and **WhatsApp** buttons.
+2. **Click any massage service** (`#treatments`) to **expand every spa location offering that service right underneath** — showing exact full address, opening hours, phone, distinct GBP (`£`) price, **`Book at [Spa]`**, and **`WhatsApp [CODE]`**.
+3. **2-Step Booking Modal**:
+   - Step 1: Choose spa location (with full addresses & prices) when clicking generic *Book a Massage* or Ritual cards.
+   - Step 2: Confirm service, duration, date, time, pressure, and guest details (locked to the exact chosen spa address).
+   - Step 3: Confirmation generates a branch-coded reference (`MAY-XXXX`, `KNI-XXXX`, `MAN-XXXX`, `EDI-XXXX`) with **one-click WhatsApp, Email, and Copy Message** buttons clearly tagging the exact **spa name + branch code + full address**.
 
-## Branch-Tagged Appointments (Never Miss Which Spa!)
-Every WhatsApp click, enquiry, email subject, and booking confirmation automatically includes:
-- Exact spa house name & city (e.g., `Willow & Stone — Knightsbridge (London SW1X)`)
-- Unique branch-coded reference (e.g., `KNI-4821`, `MAN-7319`, `EDI-2045`, `MAY-5512`)
-- One-click **Send on WhatsApp**, **Send via Email**, and **Copy Message** buttons
-
-## How to update your real spa locations & WhatsApp numbers
-Edit the `LOCATIONS` and `BASE_TREATMENTS` objects at the top of [`script.js`](script.js):
-- Update `whatsappNumber` (country code digits only, e.g., `447700900123`)
-- Update `name`, `fullName`, `city`, `shortAddress`, `phoneDisplay`, `email`, and prices
-- Add or remove houses inside `LOCATIONS` and `LOCATION_ORDER`
+## How to Edit Your Real Spas, Addresses & WhatsApp Numbers
+Update `LOCATIONS` and `SERVICES` at the top of [`script.js`](script.js):
+- `name`, `fullName`, `city`, `shortAddress`, `hoursSummary`, `phoneDisplay`, `whatsappNumber` (country code digits only, e.g., `447700900123`), `email`, and `priceDelta`.
+- In `SERVICES`, set `locations: ["mayfair", "knightsbridge", ...]` to control which spas offer each service.

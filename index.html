@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Willow &amp; Stone — Luxury UK Massage Sanctuaries</title>
-  <meta name="description" content="Four distinctive boutique massage spas across the United Kingdom — Mayfair, Knightsbridge, Manchester, and Edinburgh. Tailored bodywork, warm basalt stones, and direct branch-tagged appointment requests." />
+  <title>Willow &amp; Stone — All UK Massage Spas &amp; Direct Booking</title>
+  <meta name="description" content="Explore all four Willow & Stone boutique massage spas across the United Kingdom — Mayfair, Knightsbridge, Manchester, and Edinburgh. Click any service to view exact addresses, prices, and book directly for your chosen spa." />
   <meta property="og:title" content="Willow & Stone — Luxury UK Massage Sanctuaries" />
-  <meta property="og:description" content="Choose your preferred UK house — each with its own atmosphere, signature rituals, and direct concierge booking." />
+  <meta property="og:description" content="All four UK massage spas in one place. Choose a service, compare locations and addresses, and book directly with your chosen house." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/hero-spa.jpg" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23233027'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23f7f4ee'%3EW%3C/text%3E%3C/svg%3E" />
@@ -24,21 +24,20 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Willow & Stone Home">
-        <span class="brand-mark" id="brand-name">Willow &amp; Stone</span>
-        <span class="brand-sub" id="brand-house-label">MAY · Mayfair, London</span>
+        <span class="brand-mark">Willow &amp; Stone</span>
+        <span class="brand-sub">4 UK Massage Sanctuaries</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#houses">Locations</a>
-        <a href="#philosophy">Sanctuary</a>
-        <a href="#treatments">Menu</a>
-        <a href="#rituals">Rituals</a>
-        <a href="#visit">Visit</a>
+        <a href="#houses">All Spas</a>
+        <a href="#treatments">Services &amp; Prices</a>
+        <a href="#rituals">Signature Rituals</a>
+        <a href="#visit">Addresses</a>
       </nav>
 
       <div class="header-actions">
         <button type="button" class="btn btn-primary btn-sm" id="header-book-btn" data-open-booking>
-          Book <span id="header-book-house">Mayfair</span>
+          Book a Massage
         </button>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
           <span></span>
@@ -47,24 +46,21 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-      <div class="mobile-location-label">Choose UK Location</div>
-      <div class="mobile-location-pills" id="mobile-location-pills"></div>
       <nav aria-label="Mobile navigation">
-        <a href="#houses" class="mobile-link">Our Locations</a>
-        <a href="#philosophy" class="mobile-link">Sanctuary</a>
-        <a href="#treatments" class="mobile-link">Treatment Menu</a>
+        <a href="#houses" class="mobile-link">All 4 UK Spas</a>
+        <a href="#treatments" class="mobile-link">Services &amp; Prices</a>
         <a href="#rituals" class="mobile-link">Signature Rituals</a>
-        <a href="#visit" class="mobile-link">Visit &amp; Contact</a>
-        <button type="button" class="btn btn-primary btn-full mobile-link" data-open-booking>Book Appointment</button>
+        <a href="#visit" class="mobile-link">All Addresses</a>
+        <button type="button" class="btn btn-primary btn-full mobile-link" data-open-booking>Book a Massage</button>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Full-Bleed Location-Aware Hero -->
-    <section class="hero" id="top" aria-label="Selected spa house">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="Willow and Stone UK Collection">
       <div class="hero-media">
         <img src="assets/hero-spa.jpg" alt="Sunlit Georgian townhouse massage suite in Mayfair, London" class="hero-image" id="hero-image" />
         <div class="hero-scrim" aria-hidden="true"></div>
@@ -73,139 +69,97 @@
       <div class="container hero-content">
         <div class="hero-copy">
           <p class="eyebrow eyebrow-light">
-            <span class="branch-pill-light" id="hero-code">MAY</span>
-            <span id="hero-eyebrow">Mayfair, London W1K &middot; Georgian Quiet Luxury</span>
+            <span class="branch-pill-light">UK COLLECTION</span>
+            <span>London &middot; Manchester &middot; Edinburgh</span>
           </p>
-          <h1 id="hero-title">Restorative massage, unhurried and deeply quiet.</h1>
-          <p class="hero-lead" id="hero-lead">
-            A dedicated massage sanctuary inside a restored Georgian townhouse. Tailored bodywork, warm basalt stones, and small-batch British botanical oils.
+          <h1>Four luxury massage spas. One effortless booking.</h1>
+          <p class="hero-lead">
+            Explore all four Willow &amp; Stone sanctuaries below. Click any massage service to instantly see every spa location, full street address, hours, and price &mdash; then book directly with your chosen house.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn btn-light" id="hero-book-btn" data-open-booking>
-              Reserve at <span id="hero-cta-name">Mayfair</span>
-            </button>
-            <a href="#houses" class="link-light">Switch location <span aria-hidden="true">&rarr;</span></a>
+            <a href="#treatments" class="btn btn-light">Browse Services &amp; Locations</a>
+            <a href="#houses" class="link-light">View all 4 spas <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
       </div>
 
-      <!-- Interactive Location Switcher Strip -->
+      <!-- Hero All-Locations Mood & Quick-Jump Strip -->
       <div class="hero-bar">
         <div class="container hero-bar-inner">
-          <div class="hero-switcher" id="hero-switcher" role="tablist" aria-label="Select spa location"></div>
+          <div class="hero-switcher" id="hero-switcher" aria-label="Preview spa moods"></div>
           <div class="hero-meta-right">
-            <span id="hero-hours">Daily · 09:00 – 21:00</span>
-            <span class="bar-divider" aria-hidden="true"></span>
-            <a href="tel:+442079460821" id="hero-phone">+44 (0)20 7946 0821</a>
+            <span>All bookings auto-tagged by spa &amp; branch code</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Subtle Accreditation Strip -->
-    <div class="assurance-strip" aria-label="Standards and craft">
+    <!-- Accreditation & How Booking Works Strip -->
+    <div class="assurance-strip" aria-label="Standards">
       <div class="container assurance-inner">
+        <span>01 · Choose a Service</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>02 · Compare Spa Addresses &amp; Prices</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>03 · Book Directly on WhatsApp or Email</span>
+        <span class="dot" aria-hidden="true"></span>
         <span>FHT &amp; CThA Accredited</span>
-        <span class="dot" aria-hidden="true"></span>
-        <span>Private Heated Linen Suites</span>
-        <span class="dot" aria-hidden="true"></span>
-        <span>Small-Batch British Botanicals</span>
-        <span class="dot" aria-hidden="true"></span>
-        <span>4 Distinctive UK Houses</span>
       </div>
     </div>
 
-    <!-- All 4 Distinct UK Locations Showcase -->
+    <!-- ALL 4 UK SPAS ALWAYS VISIBLE -->
     <section class="section" id="houses">
       <div class="container">
         <div class="section-header-split reveal">
           <div>
-            <p class="eyebrow">Our UK Collection</p>
-            <h2>Four distinct houses. One quiet standard.</h2>
+            <p class="eyebrow">All UK Locations</p>
+            <h2>Every Willow &amp; Stone spa in one place.</h2>
           </div>
           <p class="section-note">
-            Select a sanctuary to preview its own atmosphere, signature menu, and direct booking concierge. Every message carries the exact house name and branch code.
+            Each sanctuary has its own architecture, atmosphere, street address, and direct WhatsApp desk. Preview any house mood or book straight inside.
           </p>
         </div>
 
         <div class="houses-grid" id="houses-grid">
-          <!-- Rendered dynamically via script.js -->
+          <!-- All 4 spa cards rendered via script.js -->
         </div>
       </div>
     </section>
 
-    <!-- Sanctuary Philosophy (Location-Adaptive) -->
-    <section class="section section-tinted" id="philosophy">
-      <div class="container philosophy-grid">
-        <div class="philosophy-media reveal">
-          <div class="image-frame">
-            <img src="assets/tea-lounge.jpg" alt="Quiet relaxation lounge with boucle armchair and herbal tea service" id="philosophy-image" />
-          </div>
-          <p class="image-caption" id="philosophy-caption">Mayfair quiet lounge &mdash; complimentary herbal infusion served before and after every session.</p>
-        </div>
-
-        <div class="philosophy-copy reveal">
-          <p class="eyebrow" id="philosophy-eyebrow">The Mayfair House · Est. 2019</p>
-          <h2 id="philosophy-title">Designed around touch, stillness, and time.</h2>
-          <p class="lead-text" id="philosophy-lead">
-            We focus exclusively on therapeutic and restorative massage. No crowded thermal queues, no rushed turnover &mdash; just quiet limewashed rooms, heated organic linen tables, and therapists who listen closely before placing a hand on your shoulders.
-          </p>
-          <p id="philosophy-body">
-            Every booking begins with a calm consultation to calibrate pressure, focus areas, and botanical oil blend, followed by unhurried recovery in our tea lounge with wild chamomile and nettle infusion.
-          </p>
-
-          <dl class="facts-row" id="philosophy-facts">
-            <div>
-              <dt id="fact-1-title">Accredited Team</dt>
-              <dd id="fact-1-desc">FHT &amp; CThA certified therapists with 6+ years clinical practice.</dd>
-            </div>
-            <div>
-              <dt id="fact-2-title">Signature Mood</dt>
-              <dd id="fact-2-desc">Sunlit limewash plaster, oak beams &amp; English lavender oils.</dd>
-            </div>
-            <div>
-              <dt id="fact-3-title">Direct Branch Ref</dt>
-              <dd id="fact-3-desc">All appointments tagged <strong id="fact-branch-code">MAY</strong> so your booking reaches this house directly.</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- Treatment Menu (Location-Adaptive + House Exclusive) -->
-    <section class="section" id="treatments">
+    <!-- INTERACTIVE SERVICES MENU — CLICK ANY SERVICE TO SEE ADDRESSES & BOOK -->
+    <section class="section section-tinted" id="treatments">
       <div class="container">
         <div class="section-header-split reveal">
           <div>
-            <p class="eyebrow">Treatment Menu &middot; <span id="menu-house-name">Mayfair</span></p>
-            <h2>Tailored bodywork for this sanctuary.</h2>
+            <p class="eyebrow">Services &amp; Locations</p>
+            <h2>Click any service to see spa addresses and book.</h2>
           </div>
           <p class="section-note">
-            Prices shown in GBP (&pound;) for <strong id="menu-city-note">Mayfair, London</strong>. Includes consultation, heated linen bed, botanical oils, and post-treatment tea.
+            Select a treatment below to reveal every UK house that offers it &mdash; with full street address, postcode, hours, and exact GBP (&pound;) price.
           </p>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter treatments by category">
-          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" id="tab-all">All Treatments</button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="exclusive" id="tab-exclusive">House Exclusive</button>
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" id="tab-all">All Services</button>
           <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="signature" id="tab-signature">Signature</button>
           <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="therapeutic" id="tab-therapeutic">Deep &amp; Therapeutic</button>
           <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="couples" id="tab-couples">Couples</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="exclusive" id="tab-exclusive">House Exclusives</button>
         </div>
 
         <div class="menu-list" id="menu-list" aria-live="polite">
-          <!-- Rendered dynamically via script.js -->
+          <!-- Expandable service rows rendered via script.js -->
         </div>
 
         <div class="menu-footer reveal">
-          <p>Gifting a quiet afternoon at <strong id="gift-house-name">Mayfair</strong>? Linen-wrapped cards and instant UK digital vouchers are available for any house.</p>
-          <button type="button" class="link-dark" data-open-enquiry>Enquire about gift vouchers <span aria-hidden="true">&rarr;</span></button>
+          <p>Not sure which house is closest to you? Scroll to view all four street addresses or open a quick WhatsApp chat.</p>
+          <a href="#visit" class="link-dark">Compare all 4 addresses <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>
 
     <!-- Signature Rituals Photo Trio -->
-    <section class="section section-tinted" id="rituals">
+    <section class="section" id="rituals">
       <div class="container">
         <div class="section-header reveal">
           <p class="eyebrow">Signature Rituals</p>
@@ -219,12 +173,12 @@
             </div>
             <div class="ritual-body">
               <div class="ritual-meta">
-                <span>75 / 105 min</span>
-                <span id="ritual-price-stone">From &pound;120</span>
+                <span>All 4 Spas &middot; 75 / 105 min</span>
+                <span>From &pound;110</span>
               </div>
               <h3>Warm Basalt Stone</h3>
               <p>Hand-smoothed volcanic stones radiate deep, even heat into tight shoulders and lower back while long rhythmic strokes ease built-up tension.</p>
-              <button type="button" class="text-action" data-book-treatment="hot-stone">Book Warm Basalt <span aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="text-action" data-pick-location-for="hot-stone">See Addresses &amp; Book <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
@@ -234,12 +188,12 @@
             </div>
             <div class="ritual-body">
               <div class="ritual-meta">
-                <span>60 / 90 min</span>
-                <span id="ritual-price-aroma">From &pound;100</span>
+                <span>All 4 Spas &middot; 60 / 90 min</span>
+                <span>From &pound;90</span>
               </div>
               <h3>Bespoke Aromatherapy</h3>
               <p>Choose your sensory mood &mdash; Rest, Clarity, or Ground &mdash; before a flowing lymphatic massage with warm British lavender and eucalyptus oil.</p>
-              <button type="button" class="text-action" data-book-treatment="aromatherapy">Book Aromatherapy <span aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="text-action" data-pick-location-for="aromatherapy">See Addresses &amp; Book <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
 
@@ -249,25 +203,25 @@
             </div>
             <div class="ritual-body">
               <div class="ritual-meta">
-                <span>90 / 120 min</span>
-                <span id="ritual-price-couples">From &pound;240</span>
+                <span>All 4 Spas &middot; 90 / 120 min</span>
+                <span>From &pound;230</span>
               </div>
               <h3>Couples Sanctuary Suite</h3>
-              <p>Our private double room features side-by-side heated tables, individually tailored pressures, warm towel foot cleansing, and herbal tea for two.</p>
-              <button type="button" class="text-action" data-book-treatment="couples-sanctuary">Book Couples Suite <span aria-hidden="true">&rarr;</span></button>
+              <p>Our private double suites feature side-by-side heated tables, individually tailored pressures, warm towel foot cleansing, and herbal tea for two.</p>
+              <button type="button" class="text-action" data-pick-location-for="couples-sanctuary">See Addresses &amp; Book <span aria-hidden="true">&rarr;</span></button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Atmospheric Dark Band (Location-Adaptive) -->
-    <section class="section section-band" aria-label="How your visit unfolds">
+    <!-- Atmospheric Dark Band: The Experience -->
+    <section class="section section-band" aria-label="How every appointment works">
       <div class="container">
         <div class="section-header-split reveal">
           <div>
             <p class="eyebrow eyebrow-light">The Ritual</p>
-            <h2>Every appointment follows three unhurried chapters.</h2>
+            <h2>Every visit across every house follows three calm chapters.</h2>
           </div>
           <p class="section-note section-note-light">
             Arrive ten minutes early to slip into warm cotton robes and leave the city outside.
@@ -277,75 +231,61 @@
         <ol class="steps-grid">
           <li class="step-item reveal">
             <span class="step-num">01</span>
-            <h3>Arrival &amp; Consultation</h3>
-            <p>Settle in with warm herbal infusion as your therapist reviews tension areas, preferred pressure, and your bespoke botanical oil blend.</p>
+            <h3>Choose Service &amp; House</h3>
+            <p>Pick your massage, compare exact street addresses, hours, and prices across Mayfair, Knightsbridge, Manchester, and Edinburgh.</p>
           </li>
           <li class="step-item reveal">
             <span class="step-num">02</span>
             <h3>Tailored Bodywork</h3>
-            <p>Unwind on a heated Belgian linen table under soft daylight or candlelight, combining clinical precision with slow restorative rhythm.</p>
+            <p>Unwind on a heated Belgian linen table under soft daylight or candlelight with small-batch British botanical oils calibrated to your pressure.</p>
           </li>
           <li class="step-item reveal">
             <span class="step-num">03</span>
-            <h3>Quiet Recovery</h3>
-            <p>Take your time returning to the day in the tea lounge with chamomile infusion, warm citrus towel, and personalised aftercare notes.</p>
+            <h3>Quiet Tea Recovery</h3>
+            <p>Return gently to the day with wild chamomile infusion, warm citrus towel, and aftercare notes from your accredited therapist.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- Local Guest Notes -->
-    <section class="section section-tinted" aria-label="Guest reviews">
+    <!-- Guest Notes across UK -->
+    <section class="section section-tinted" aria-label="Guest reviews across UK locations">
       <div class="container">
         <div class="section-header reveal">
-          <p class="eyebrow">Guest Notes &middot; <span id="quotes-house-name">Mayfair</span></p>
-          <h2>Kind words from returning visitors.</h2>
+          <p class="eyebrow">Guest Notes</p>
+          <h2>Kind words from our four UK houses.</h2>
         </div>
 
-        <div class="quotes-grid" id="quotes-grid">
-          <!-- Rendered dynamically per location via script.js -->
+        <div class="quotes-grid">
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;The calmest hour I&rsquo;ve spent in London. So helpful clicking the massage and seeing both Mayfair and Knightsbridge addresses side by side.&rdquo;</blockquote>
+            <figcaption>&mdash; Hannah Whitaker, <span>Mayfair [MAY]</span></figcaption>
+          </figure>
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;Booked the Midnight Amber Candle Massage for 8pm in Knightsbridge &mdash; WhatsApp already tagged KNI so reception had my suite warmed.&rdquo;</blockquote>
+            <figcaption>&mdash; Amira Al-Mansoor, <span>Knightsbridge [KNI]</span></figcaption>
+          </figure>
+          <figure class="quote-item reveal">
+            <blockquote>&ldquo;The travertine arches in Manchester and pine-scented rooms in Edinburgh both feel genuinely five-star. Easy direct booking every time.&rdquo;</blockquote>
+            <figcaption>&mdash; Daniel Hughes, <span>Manchester [MAN]</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Visit & Branch-Tagged Enquiry -->
+    <!-- All 4 Addresses Directory + Direct Branch-Tagged Enquiry -->
     <section class="section" id="visit">
       <div class="container visit-grid">
-        <div class="visit-info reveal">
-          <p class="eyebrow">
-            <span class="branch-pill" id="visit-code">MAY</span>
-            <span id="visit-eyebrow">Visit Mayfair</span>
-          </p>
-          <h2 id="visit-title">Find us in the heart of Mayfair.</h2>
-          <p class="lead-text" id="visit-directions">
-            A five-minute walk from Bond Street and Green Park stations. Please ring the brass bell beside the courtyard door on arrival.
+        <div class="visit-directory reveal">
+          <p class="eyebrow">All 4 Addresses</p>
+          <h2>Visit any Willow &amp; Stone sanctuary.</h2>
+          <p class="lead-text">
+            Every booking, WhatsApp message, and email automatically carries the exact house name, branch code, and street address.
           </p>
 
-          <dl class="contact-list">
-            <div>
-              <dt>Address</dt>
-              <dd id="visit-address">14 Mount Street, Mayfair<br />London W1K 2TH, United Kingdom</dd>
-            </div>
-            <div>
-              <dt>Telephone</dt>
-              <dd><a href="tel:+442079460821" id="visit-phone">+44 (0)20 7946 0821</a></dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:mayfair@willowandstone.co.uk" id="visit-email">mayfair@willowandstone.co.uk</a></dd>
-            </div>
-            <div>
-              <dt>Opening Hours</dt>
-              <dd id="visit-hours">Mon &ndash; Fri: 09:00 &ndash; 21:00<br />Sat &ndash; Sun: 10:00 &ndash; 20:00</dd>
-            </div>
-          </dl>
-
-          <div class="visit-actions">
-            <button type="button" class="btn btn-primary" data-open-booking>Book <span id="visit-book-house">Mayfair</span></button>
-            <a class="btn btn-outline" href="https://wa.me/442079460821" target="_blank" rel="noopener noreferrer" id="visit-whatsapp">WhatsApp This House</a>
-            <button type="button" class="btn btn-ghost" id="copy-house-link">Copy Direct Link</button>
+          <div class="address-directory" id="address-directory">
+            <!-- Rendered via script.js -->
           </div>
-          <p class="copy-feedback" id="copy-link-feedback" role="status" aria-live="polite"></p>
         </div>
 
         <div class="enquiry-panel reveal">
@@ -353,12 +293,12 @@
             <span class="dest-dot" aria-hidden="true"></span>
             Sending to: <strong id="enq-destination-label">Willow &amp; Stone — Mayfair [MAY]</strong>
           </div>
-          <h3>Send a direct enquiry</h3>
-          <p>Questions about pregnancy massage, private group bookings, or vouchers? Choose a house and send directly on WhatsApp with the spa name auto-tagged.</p>
+          <h3>Direct spa enquiry</h3>
+          <p>Select the exact spa location below. Your WhatsApp message will automatically carry the spa name, branch code, and address.</p>
 
           <form id="enquiry-form" novalidate>
             <div class="form-row">
-              <label for="enq-location">Spa location</label>
+              <label for="enq-location">Choose spa location</label>
               <select id="enq-location" name="location"></select>
             </div>
             <div class="form-row-grid">
@@ -384,9 +324,7 @@
               <label for="enq-message">Message</label>
               <textarea id="enq-message" name="message" rows="3" placeholder="Tell us your preferred date, treatment, or question..." required></textarea>
             </div>
-            <div class="enquiry-btn-row">
-              <button type="submit" class="btn btn-primary btn-full">Send via WhatsApp</button>
-            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Enquiry via WhatsApp</button>
             <p class="form-feedback" id="enquiry-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -402,73 +340,69 @@
           <span class="brand-mark">Willow &amp; Stone</span>
           <p>Four distinctive boutique massage sanctuaries across the United Kingdom.</p>
         </div>
-        <div class="footer-houses" id="footer-houses">
-          <!-- Populated dynamically with clickable location links -->
-        </div>
+        <div class="footer-houses" id="footer-houses"></div>
       </div>
 
       <div class="footer-bottom">
         <p>&copy; <span id="current-year">2026</span> Willow &amp; Stone Collection. All rights reserved.</p>
-        <p class="demo-note" id="footer-active-note">Viewing: Mayfair, London W1K &middot; Branch Code MAY</p>
+        <p class="demo-note">Mayfair [MAY] &middot; Knightsbridge [KNI] &middot; Manchester [MAN] &middot; Edinburgh [EDI]</p>
       </div>
     </div>
   </footer>
 
-  <!-- Subtle Floating Location-Aware WhatsApp Concierge Pill -->
-  <a href="https://wa.me/442079460821" target="_blank" rel="noopener noreferrer" class="floating-concierge" id="floating-whatsapp" aria-label="WhatsApp concierge for selected spa location">
-    <span class="concierge-dot" aria-hidden="true"></span>
-    <span class="concierge-text">
-      <small>WhatsApp Concierge</small>
-      <strong id="floating-house-name">Mayfair [MAY]</strong>
-    </span>
-  </a>
+  <!-- Floating Quick WhatsApp House Picker -->
+  <div class="concierge-wrap" id="concierge-wrap">
+    <div class="concierge-menu" id="concierge-menu" aria-hidden="true">
+      <p class="concierge-menu-title">Message a spa directly</p>
+      <div id="concierge-menu-list"></div>
+    </div>
+    <button type="button" class="floating-concierge" id="concierge-toggle" aria-expanded="false" aria-controls="concierge-menu">
+      <span class="concierge-dot" aria-hidden="true"></span>
+      <span class="concierge-text">
+        <small>WhatsApp Concierge</small>
+        <strong>Choose a Spa</strong>
+      </span>
+    </button>
+  </div>
 
-  <!-- Location-Tagged Booking Modal -->
+  <!-- 2-Step Service-to-Location Booking Modal -->
   <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
     <div class="modal-panel">
       <div class="modal-header">
         <div>
-          <p class="eyebrow">Direct Branch Reservation</p>
-          <h2 id="booking-modal-title">Reserve your massage</h2>
+          <p class="eyebrow" id="modal-step-eyebrow">Step 1 of 2 · Choose Spa Location</p>
+          <h2 id="booking-modal-title">Select your spa</h2>
         </div>
         <button type="button" class="modal-close" id="modal-close" aria-label="Close booking dialog">&times;</button>
       </div>
 
-      <div id="booking-form-wrap">
-        <div class="modal-branch-banner" id="modal-branch-banner">
+      <!-- STEP 1: Pick Spa Location & See Exact Addresses -->
+      <div id="booking-step-location">
+        <p class="step-intro" id="step-location-intro">Choose which UK house you would like to visit for your appointment.</p>
+        <div class="modal-locations-list" id="modal-locations-list"></div>
+      </div>
+
+      <!-- STEP 2: Booking Form (Locked to Selected Spa + Address) -->
+      <div id="booking-step-form" hidden>
+        <div class="modal-branch-banner">
           <img src="assets/hero-spa.jpg" alt="" id="modal-branch-thumb" />
-          <div>
+          <div class="modal-branch-info">
             <span class="modal-branch-tag" id="modal-branch-code">MAY · LONDON W1K</span>
             <strong id="modal-branch-name">Willow &amp; Stone — Mayfair</strong>
-            <span class="modal-branch-addr" id="modal-branch-addr">14 Mount Street, Mayfair</span>
+            <span class="modal-branch-addr" id="modal-branch-addr">14 Mount Street, Mayfair, London W1K 2TH</span>
           </div>
+          <button type="button" class="change-loc-btn" id="change-location-btn">Change</button>
         </div>
 
         <form id="booking-form" novalidate>
           <div class="form-row-grid">
             <div class="form-row">
-              <label for="book-location">Spa location</label>
-              <select id="book-location" name="location" required></select>
-            </div>
-            <div class="form-row">
-              <label for="book-treatment">Treatment</label>
+              <label for="book-treatment">Service / Treatment</label>
               <select id="book-treatment" name="treatment" required></select>
             </div>
-          </div>
-
-          <div class="form-row-grid">
             <div class="form-row">
-              <label for="book-duration">Duration</label>
+              <label for="book-duration">Duration &amp; price</label>
               <select id="book-duration" name="duration" required></select>
-            </div>
-            <div class="form-row">
-              <label for="book-pressure">Preferred pressure</label>
-              <select id="book-pressure" name="pressure">
-                <option value="Gentle">Gentle &amp; soothing</option>
-                <option value="Medium" selected>Medium &amp; balanced</option>
-                <option value="Firm">Firm</option>
-                <option value="Deep Tissue">Deep tissue</option>
-              </select>
             </div>
           </div>
 
@@ -495,24 +429,34 @@
 
           <div class="form-row-grid">
             <div class="form-row">
-              <label for="book-name">Full name</label>
-              <input type="text" id="book-name" name="name" placeholder="Full name" required />
+              <label for="book-pressure">Preferred pressure</label>
+              <select id="book-pressure" name="pressure">
+                <option value="Gentle">Gentle &amp; soothing</option>
+                <option value="Medium" selected>Medium &amp; balanced</option>
+                <option value="Firm">Firm</option>
+                <option value="Deep Tissue">Deep tissue</option>
+              </select>
             </div>
             <div class="form-row">
-              <label for="book-phone">UK mobile / phone</label>
-              <input type="tel" id="book-phone" name="phone" placeholder="+44 7700 900123" required />
+              <label for="book-name">Full name</label>
+              <input type="text" id="book-name" name="name" placeholder="Full name" required />
             </div>
           </div>
 
           <div class="form-row-grid">
             <div class="form-row">
+              <label for="book-phone">UK mobile / phone</label>
+              <input type="tel" id="book-phone" name="phone" placeholder="+44 7700 900123" required />
+            </div>
+            <div class="form-row">
               <label for="book-email">Email address</label>
               <input type="email" id="book-email" name="email" placeholder="you@example.co.uk" required />
             </div>
-            <div class="form-row">
-              <label for="book-notes">Focus / note (optional)</label>
-              <input type="text" id="book-notes" name="notes" placeholder="e.g. upper shoulders" />
-            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="book-notes">Focus area / note (optional)</label>
+            <input type="text" id="book-notes" name="notes" placeholder="e.g. upper shoulders, lower back" />
           </div>
 
           <div class="booking-summary">
@@ -524,18 +468,20 @@
           </div>
 
           <button type="submit" class="btn btn-primary btn-full">Prepare Appointment Request</button>
-          <p class="modal-disclaimer">Next step lets you send this branch-tagged appointment directly via WhatsApp or Email.</p>
+          <p class="modal-disclaimer">Next step gives you instant WhatsApp, Email, and Copy buttons pre-tagged with this exact spa address.</p>
           <p class="form-feedback" id="booking-error" role="alert"></p>
         </form>
       </div>
 
+      <!-- STEP 3: Confirmation (Auto-Tagged for Owner!) -->
       <div id="booking-confirmation" class="confirmation-view" hidden>
         <p class="eyebrow">Ready to Send · <span id="confirmation-branch-tag">MAY</span></p>
         <h3>Your appointment request is prepared.</h3>
         <div class="confirmation-code">
           <div>
-            <span>Branch &amp; Reference</span>
+            <span>Booked Spa &amp; Address</span>
             <small id="confirmation-house-sub">Willow &amp; Stone — Mayfair</small>
+            <em id="confirmation-house-addr">14 Mount Street, Mayfair, London W1K 2TH</em>
           </div>
           <strong id="confirmation-ref">MAY-0000</strong>
         </div>
